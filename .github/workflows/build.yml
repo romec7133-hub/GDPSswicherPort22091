@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Build Server API
-        uses: hiimjasmine00/build-geode-mod@xwin
+        uses: geode-sdk/build-geode-mod@main
         with:
           path: server-api
           bindings: geode-sdk/bindings
@@ -64,7 +64,7 @@ jobs:
           path: ${{ github.workspace }}/cli-profile/geode/mods
 
       - name: Build GDPS Switcher
-        uses: hiimjasmine00/build-geode-mod@xwin
+        uses: geode-sdk/build-geode-mod@main
         with:
           path: gdps-switcher
           bindings: geode-sdk/bindings
